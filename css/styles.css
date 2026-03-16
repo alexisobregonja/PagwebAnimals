@@ -1,0 +1,473 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ html,body {
+    height: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    flex: 1;
+}
+
+.header {
+    background: linear-gradient(to right, #4a4a4a, #3f6f9c);
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo más pequeño */
+.logo {
+    width: 80px; /* tamaño logo de 120px a 80px */
+    height: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.logo span {
+    color: #9ed0ff;
+}
+
+/* Menú */
+.menu a {
+    font-size: 18px; /* logo tamaño */
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Contenedor principal uniforme */
+.contenedor {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* Columnas iguales */
+    gap: 30px;
+    padding: 40px;
+    max-width: 1400px; /* Ancho */
+    margin: 0 auto; /* Centrado */
+    background-color: white;
+}
+
+.bienvenida h2 {
+    font-size: 40px;
+    color: #3f6f9c;
+    margin-bottom: 16px;
+}
+
+.bienvenida h3 {
+    font-size: 30px;
+}
+
+.bienvenida p {
+    font-size: 22px;
+    line-height: 1.6;
+}
+
+/* Imagen destacada - Tamaño  */
+.destacado img {
+    width: 100%;
+    max-width: 300px; /* Límite de tamaño */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.destacado button{
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: none;
+  background-color: #9ed0ff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.destacado button:hover{
+  background-color: #7ab8e8;
+}
+
+/* Perfil */
+.perfil {
+    font-size: 18px; /* Reducido de 25px */
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.perfil img {
+    width: 100%; /*  % */
+    max-width: 300px; /* Límite de tamaño */
+    border-radius: 8px;
+    margin: 10px 0;
+}
+
+.perfil button {
+    margin-top: 10px;
+    padding: 10px 18px;
+    border: none;
+    background-color: #9ed0ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+.perfil button:hover {
+    background-color: #7ab8e8;
+}
+
+.footer {
+    background-color: #444;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    user-select: none;
+}
+
+/* Página de Donar */
+.intro-adoptar {
+    background-color: #444;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.donar-container {
+    display: flex;
+    gap: 40px;
+    padding: 40px;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.donar-info {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.donar-info h2 {
+    color: #3f6f9c;
+    margin-bottom: 15px;
+}
+
+.donar-info img {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+/* Formulario */
+.donar-formulario {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.donar-formulario h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #3f6f9c;
+}
+
+.donar-formulario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.donar-formulario label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.donar-formulario input,
+.donar-formulario select,
+.donar-formulario textarea {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.donar-formulario button {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #9ed0ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donar-formulario button:hover {
+    background-color: #7ab8e8;
+}
+/* ====== ADOPTAR (galería) ====== */
+.galeria{
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /* 4 presentaciones de animales en una fila */
+  gap: 20px;
+}
+
+.card{
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+  text-align: center;
+}
+
+.card img{
+  width: 100%;
+  height: 300px;       /* mismo tamaño para todas */
+  object-fit: cover;   /* recorta sin deformar */
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.card h3{
+  margin: 10px 0 6px;
+  text-transform: capitalize;
+}
+
+.card button{
+  margin-top: 10px;
+  padding: 10px 14px;
+  border: none;
+  background-color: #9ed0ff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.card button:hover{
+  background-color: #7ab8e8;
+}
+
+
+/* Contenedor que divide texto e imagen */
+.contenedor-conocenos {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+/* Columna del texto */
+.seccion-texto {
+    flex: 1; /* Ocupa el espacio disponible */
+}
+
+.bloque-conocenos {
+    margin-bottom: 30px;
+}
+
+.bloque-conocenos h2 {
+    color: #3f6f9c;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.bloque-conocenos p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Columna de la imagen */
+.seccion-imagen {
+    flex: 1;
+    text-align: center;
+}
+
+.seccion-imagen img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+/* Contenedor principal del login */
+.contenedor-login {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    min-height: 80vh; /* Ajusta el alto para que no este al mismo nivel con el header */
+    flex: 1;
+    background: linear-gradient(150deg, rgb(255, 255, 255), #4a76a8); 
+}
+
+/* La tarjeta blanca del login */
+.login-box {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    width: 350px; /* Tamaño fijo para tu pantalla */
+    text-align: center;
+}
+
+/* Título */
+.login-box h1 {
+    margin-bottom: 20px;
+    font-family: sans-serif;
+}
+
+/* Espaciado de los campos */
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botón de Iniciar */
+.btn-login {
+    width: 100%;
+    padding: 10px;
+    background-color: #4a76a8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Enlaces */
+.recordar, .registrarse {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.recordar a, .registrarse a {
+    color: #4a76a8;
+    text-decoration: none;
+}
+
+.recordar a:hover, .registrarse a:hover {
+    text-decoration: underline;
+
+}
+
+/* Contenedor principal que usa Flexbox para poner las secciones de lado */
+.voluntariado-container {
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    gap: 20px;
+}
+
+/* Estilo para las tarjetas (los cuadros grises redondeados) */
+.info-voluntariado, .registro-voluntario {
+    background-color: #e0e0e0d6; 
+    padding: 25px;
+    border-radius: 15px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* La sección de información es más ancha */
+.info-voluntariado {
+    flex: 2;
+    min-width: 300px;
+}
+
+/* La sección de registro es más angosta */
+.registro-voluntario {
+    flex: 1;
+    min-width: 250px;
+}
+
+/* Estilo para la imagen del perrito */
+.img-voluntario {
+    width: 100%;
+    max-width: 300px;
+    border-radius: 10px;
+    margin-top: 15px;
+    display: block;
+}
+
+/* Estilos para el formulario */
+.registro-voluntario form {
+    display: flex;
+    flex-direction: column;
+}
+
+.registro-voluntario label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.registro-voluntario input {
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Botón de enviar */
+.btn-enviar {
+    margin-top: 20px;
+    padding: 12px;
+    background-color: #4a76a8; /* */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-enviar:hover {
+    background-color: #395d84;
+}
+
+
